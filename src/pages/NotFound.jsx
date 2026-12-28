@@ -1,0 +1,1 @@
+import {Link} from 'react-router-dom';export default function NotFound(){return <div className="container page-shell not-found"><p className="eyebrow">404 / OFFSIDE</p><h1>WRONG SIDE<br/><em>OF THE LINE.</em></h1><Link to="/" className="button button-lime">BACK HOME</Link></div>}
