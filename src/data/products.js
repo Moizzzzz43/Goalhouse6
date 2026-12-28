@@ -1,0 +1,15 @@
+export const products = [
+ {id:1,name:'Real Madrid Home Jersey',club:'Real Madrid',player:'Kylian Mbappé',number:10,price:5490,category:'Club',tag:'BEST SELLER',color:'#f4f2e9',accent:'#d8c8a0',description:'A clean home-inspired fan jersey with crisp white styling and subtle gold details.'},
+ {id:2,name:'Inter Miami Jersey',club:'Inter Miami',player:'Lionel Messi',number:10,price:4990,category:'Club',tag:'TRENDING',color:'#f4a8c6',accent:'#171717',description:'A vibrant pink fan jersey inspired by the energy of South Florida.'},
+ {id:3,name:'Al Nassr Home Jersey',club:'Al Nassr',player:'Cristiano Ronaldo',number:7,price:4590,category:'Club',tag:'FAN FAVOURITE',color:'#f5d84a',accent:'#153d92',description:'Bold yellow and blue colours for supporters of the Riyadh side.'},
+ {id:4,name:'Manchester City Jersey',club:'Manchester City',player:'Erling Haaland',number:9,price:5290,category:'Club',tag:'NEW DROP',color:'#83c9e8',accent:'#ffffff',description:'Sky-blue matchday energy in a comfortable everyday fan fit.'},
+ {id:5,name:'Barcelona Home Jersey',club:'Barcelona',player:'Lamine Yamal',number:10,price:5390,category:'Club',tag:'NEW DROP',color:'#9b1738',accent:'#233b91',description:'Classic blaugrana-inspired stripes with a modern streetwear feel.'},
+ {id:6,name:'Liverpool Home Jersey',club:'Liverpool',player:'Mohamed Salah',number:11,price:5190,category:'Club',tag:'BEST SELLER',color:'#c91f35',accent:'#f4d54d',description:'A bold red fan jersey made for loud nights and loyal support.'},
+ {id:7,name:'Argentina Home Jersey',club:'Argentina',player:'Lionel Messi',number:10,price:4990,category:'National Team',tag:'ICONIC',color:'#8dc9e8',accent:'#ffffff',description:'Sky-blue and white stripes celebrating the champions of the world.'},
+ {id:8,name:'Brazil Home Jersey',club:'Brazil',player:'Vinícius Jr',number:7,price:4890,category:'National Team',tag:'FAN FAVOURITE',color:'#f5d52f',accent:'#21864c',description:'A bright canary-yellow fan jersey inspired by jogo bonito.'},
+ {id:9,name:'France Home Jersey',club:'France',player:'Ousmane Dembélé',number:10,price:4790,category:'National Team',tag:'POPULAR',color:'#182c62',accent:'#e9e9e9',description:'Deep navy styling with a clean tricolour-inspired finish.'},
+ {id:10,name:'Bayern Munich Jersey',club:'Bayern Munich',player:'Harry Kane',number:9,price:5190,category:'Club',tag:'POPULAR',color:'#d3263d',accent:'#ffffff',description:'A confident red look for fans of the German champions.'},
+ {id:11,name:'Portugal Home Jersey',club:'Portugal',player:'Bruno Fernandes',number:8,price:4690,category:'National Team',tag:'LIMITED STYLE',color:'#bd2535',accent:'#28754d',description:'Rich red and green colours with a classic national-team feel.'},
+ {id:12,name:'Dortmund Home Jersey',club:'Borussia Dortmund',player:'Serhou Guirassy',number:9,price:4590,category:'Club',tag:'NEW DROP',color:'#f4dc26',accent:'#171717',description:'Electric yellow and black, built for the Yellow Wall spirit.'}
+];
+export const money = value => new Intl.NumberFormat('en-PK',{style:'currency',currency:'PKR',maximumFractionDigits:0}).format(value);
